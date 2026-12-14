@@ -161,7 +161,7 @@ streamlit run app.py
 Run the automated test suite covering dataset processing, metadata filtering, hybrid search, and anti-hallucination grounding:
 
 ```bash
-pytest -v tests/
+python -m pytest -v tests/
 ```
 
 To execute the 10 sample test queries via CLI:
