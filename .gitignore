@@ -28,6 +28,7 @@ wheels/
 *.pem
 .env
 .env.*
+!.env.example
 
 
 *.key
@@ -36,9 +37,15 @@ wheels/
 # Vectorstore cache & temporary test outputs
 vectorstore/
 vectorstore_test/
+vectorstore_test_*/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
 
 # Streamlit
 .streamlit/secrets.toml

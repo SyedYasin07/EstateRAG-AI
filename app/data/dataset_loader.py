@@ -52,6 +52,9 @@ class DatasetLoader:
         return self.properties
 
     def _clean_and_transform(self, df: pd.DataFrame) -> Tuple[pd.DataFrame, List[PropertyItem]]:
+        if df.empty:
+            return df.copy(), []
+
         # Normalize column names to lowercase with underscores
         df.columns = [str(c).strip().lower().replace(" ", "_") for c in df.columns]
 

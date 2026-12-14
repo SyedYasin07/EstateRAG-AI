@@ -98,7 +98,7 @@ The system enables users to express property search requirements in natural lang
 
 ## 📊 Dataset Schema
 
-The primary data source is `data/properties.csv` containing 60 listings across Indian tech hubs (Bangalore, Mumbai, Hyderabad, Pune, Delhi NCR, Chennai):
+The primary data source is `data/properties.csv` containing 94 listings across 9 Indian cities (Tirupati, Vijayawada, Guntur, Bangalore, Hyderabad, Mumbai, Chennai, Pune, and Delhi NCR):
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -122,8 +122,8 @@ The primary data source is `data/properties.csv` containing 60 listings across I
 
 ### 1. Clone the Repository & Setup Virtual Environment
 ```bash
-git clone https://github.com/your-username/real-estate-rag.git
-cd real-estate-rag
+git clone https://github.com/SyedYasin07/EstateRAG-AI.git
+cd EstateRAG-AI
 
 python -m venv venv
 # Windows:

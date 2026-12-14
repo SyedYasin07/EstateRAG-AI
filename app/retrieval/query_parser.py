@@ -50,8 +50,12 @@ class QueryParser:
 
     @classmethod
     def parse(cls, query: str) -> ParsedQuery:
+        if not isinstance(query, str):
+            raise ValueError("Query must be a string.")
         q_lower = query.lower().strip()
         parsed = ParsedQuery(raw_query=query)
+        if not q_lower:
+            return parsed
 
         # Check for explicit non-existent query pattern
         if any(phrase in q_lower for phrase in [
